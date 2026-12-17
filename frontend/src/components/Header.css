@@ -1,0 +1,166 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background: #e4f3f6;
+    color: #000000;
+
+}
+
+.header.admin {
+    background: linear-gradient(5deg, black, rgba(0, 0, 0, 0.85), rgba(43, 43, 2, 0.6), rgba(177, 247, 241, 0.3));
+    position: sticky;
+    top: 0;
+    width: 100%;
+    backdrop-filter: blur(50px);
+    z-index: 50;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 200px;
+    height: 150px;
+}
+
+.logoAdmin {
+    width: 200px;
+    height: 150px;
+    filter: grayscale(80%);
+}
+
+.right-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.visitors {
+    font-size: 14px;
+}
+
+.btn {
+    background: #e4f3f6;
+    border: none;
+    padding: 14px 30px;
+    color: black;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 25px;
+    border-radius: 20px;
+}
+
+.log-btn {
+    background: #38cbe1;
+    border: none;
+    padding: 14px 30px;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 25px;
+    border-radius: 20px;
+}
+
+.btn:hover {
+    color: #f34312;
+}
+
+.log-btn:hover {
+    background: radial-gradient(circle, rgba(231, 99, 99, 0.8), #f34312);
+}
+
+@media (max-width: 1024px) {
+    .header {
+        padding: 0 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .logo img,
+    .logoAdmin {
+        width: 150px;
+        height: 110px;
+    }
+
+    .btn,
+    .log-btn {
+        font-size: 18px;
+        padding: 10px 22px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 5px;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .header.admin {
+        padding-top: 0;
+
+    }
+
+
+    .logo {
+        flex-direction: column;
+    }
+
+    .right-box {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo img,
+    .logoAdmin {
+        width: 120px;
+        height: 85px;
+    }
+
+    .btn,
+    .log-btn {
+        font-size: 16px;
+        padding: 8px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo img,
+    .logoAdmin {
+        width: 90px;
+        height: 70px;
+    }
+
+    .right-box {
+        flex-wrap: nowrap;
+
+    }
+
+    .btn,
+    .log-btn {
+        width: 50%;
+        font-size: 8px;
+        border-radius: 3px;
+        white-space: nowrap;
+
+    }
+
+
+}

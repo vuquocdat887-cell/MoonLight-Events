@@ -1,0 +1,74 @@
+.feedback {
+    width: 100%;
+}
+
+.feedback-form {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.feedback-form textarea {
+    flex: 1;
+    min-height: 80px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    resize: none;
+    outline: none;
+}
+
+.feedback-form button {
+    padding: 10px 14px;
+    background: #ff7c01;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.feedback-item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+@media (max-width: 1024px) {
+    .feedback-form textarea {
+        font-size: 14px;
+    }
+
+    .feedback-form button {
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .feedback-form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .feedback-form button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .feedback-form textarea {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .feedback-form button {
+        font-size: 13px;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .feedback-item {
+        font-size: 13px;
+    }
+}

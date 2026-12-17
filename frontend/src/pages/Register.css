@@ -1,0 +1,126 @@
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f6f8;
+}
+
+.register-box {
+    width: 380px;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+}
+
+.register-box h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    text-align: center;
+    color: #626161;
+}
+
+.register-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.register-box input {
+    padding: 11px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+    background: #fff;
+}
+
+.register-box input:focus {
+    border-color: #999;
+}
+
+.register-box button {
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #3f94a4;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.register-box button:hover {
+    opacity: 0.85;
+}
+
+.register-box a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #555;
+    text-decoration: none;
+}
+
+.register-box a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+    .register-box {
+        width: 340px;
+        padding: 24px;
+    }
+
+    .register-box h2 {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 768px) {
+    .register-page {
+        padding: 20px;
+    }
+
+    .register-box {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .register-box input,
+    .register-box button {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .register-box {
+        padding: 18px;
+        border-radius: 10px;
+    }
+
+    .register-box h2 {
+        font-size: 16px;
+    }
+
+    .register-box form {
+        gap: 10px;
+    }
+
+    .register-box input {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .register-box button {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .register-box a {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,160 @@
+.admin.table-box {
+    background: radial-gradient(circle,
+            rgba(40, 41, 80, 0.2),
+            #c4b9ac,
+            rgba(40, 41, 80, 0.3),
+            rgba(73, 59, 1, 0.3));
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(120, 90, 60, 0.1);
+    box-shadow: 0 12px 28px rgba(80, 60, 40, 0.08);
+}
+
+.admin.table-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin.table-box thead {
+    background: rgba(120, 90, 60, 0.06);
+}
+
+.admin.table-box th,
+.admin.table-box td {
+    padding: 14px;
+    text-align: left;
+    color: #2f2f4b;
+    background: transparent;
+}
+
+.admin.table-box tbody tr {
+    border-top: 1px solid rgba(120, 90, 60, 0.08);
+    transition: 0.2s;
+}
+
+.admin.table-box tbody tr:hover {
+    background: rgba(120, 90, 60, 0.05);
+}
+
+.admin.table-box img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+}
+
+.fb-actions {
+    display: flex;
+}
+
+.fb-actions button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background: #f3f3f3;
+    margin: 5px;
+    transition: 0.2s;
+}
+
+.fb-actions button:last-child {
+    color: #ff3b30;
+}
+
+.admin .fb-actions button {
+    width: 50px;
+    height: 45px;
+    padding: 7px 12px;
+    border-radius: 10px;
+    margin: 5px;
+    cursor: pointer;
+    background: linear-gradient(rgba(191, 119, 74, 0.2), rgba(12, 20, 46, 0.1), rgba(252, 245, 241, 0.2));
+    border: 1px solid rgba(120, 90, 60, 0.1);
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+.admin .fb-actions button:hover {
+    transform: translateY(-1px);
+    background: rgba(120, 90, 60, 0.08);
+}
+
+.admin .fb-actions button:last-child {
+    color: #7a2e2e;
+
+}
+
+
+@media (max-width: 1024px) {
+
+    .admin.table-box th,
+    .admin.table-box td {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .admin.table-box img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .fb-actions button {
+        padding: 6px 10px;
+        margin: 3px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin.table-box {
+        overflow-x: auto;
+    }
+
+    .admin.table-box table {
+        min-width: 700px;
+    }
+
+    .admin.table-box th,
+    .admin.table-box td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .fb-actions {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .fb-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin.table-box {
+        border-radius: 14px;
+    }
+
+    .admin.table-box table {
+        min-width: 600px;
+    }
+
+    .admin.table-box th,
+    .admin.table-box td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .admin.table-box img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .fb-actions button {
+        font-size: 12px;
+        padding: 6px 8px;
+    }
+}

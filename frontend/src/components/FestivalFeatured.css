@@ -1,0 +1,128 @@
+.festival-featured {
+  position: relative;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.festival-featured .img-box {
+  overflow: hidden;
+  transition: transform 2s ease;
+  height: 100%;
+}
+
+.festival-featured:hover .img-box, .festival-featured:hover .info {
+  transform: translateY(-2px);
+}
+
+.festival-featured .info {
+  position: absolute;
+  bottom: 60px;
+  right: 3px;
+  text-shadow: 0 0 20px black;
+  padding: 12px;
+  color: #ffffff;
+  transition: transform ease;
+}
+
+.festival-featured::after {
+  content: "";
+  inset: 0;
+  background: linear-gradient(black, white);
+}
+
+.festival-featured .info h3 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.festival-featured .info p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+.festival-featured.Aimg .img-box {
+  width: 100%;
+  height: 500px;
+}
+
+.festival-featured.Aimg img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.festival-featured.Aimg .info {
+  width: 100%;
+  color: black;
+}
+
+.view-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+@media (max-width: 1024px) {
+  .festival-featured.Aimg .img-box {
+    height: 420px;
+  }
+
+  .festival-featured .info h3 {
+    font-size: 16px;
+  }
+
+  .festival-featured .info p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .festival-featured {
+    margin-top: 10px;
+  }
+
+  .festival-featured.Aimg .img-box {
+    height: 320px;
+  }
+
+  .festival-featured .info {
+    bottom: 0;
+    right: 0;
+    left: 0;
+    padding: 10px;
+  }
+
+  .festival-featured .info h3 {
+    font-size: 15px;
+  }
+
+  .festival-featured .info p {
+    font-size: 12px;
+  }
+
+  .festival-featured:hover .img-box,
+  .festival-featured:hover .info {
+    transform: none;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .festival-featured.Aimg .img-box {
+    height: 220px;
+  }
+
+  .festival-featured .info {
+    padding: 8px;
+  }
+
+  .festival-featured .info h3 {
+    font-size: 14px;
+  }
+
+  .festival-featured .info p {
+    font-size: 11px;
+  }
+}

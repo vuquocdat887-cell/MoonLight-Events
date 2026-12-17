@@ -1,0 +1,357 @@
+.filter-bar {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    border: solid 1px rgb(197, 193, 193);
+    border-radius: 10px;
+    padding: 5px;
+    height: 80%;
+    width: 90%;
+    padding-left: 20px;
+    background: linear-gradient(360deg, rgba(250, 248, 248, 0.1), rgba(71, 250, 247, 0.3), #e4f3f6);
+}
+
+.filter-bar.sort-mode {
+    justify-content: flex-end;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 15px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.sort-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.sort-content span {
+    letter-spacing: 2px;
+}
+
+.filter-bar input, select {
+    padding: 5px 40px;
+    border: solid 1px rgb(218, 215, 215);
+    border-radius: 10px;
+    margin: 0 10px;
+}
+
+.sort-content button {
+    border: solid 1px rgb(218, 215, 215);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.sort-content button:hover {
+    background: rgb(210, 209, 209);
+}
+
+.filter-bar.fes-filter {
+    background: rgba(160, 222, 245, 0.4);
+    border: 2px solid;
+    border-color: rgba(160, 222, 245, 0.05) #404040 #404040 #ffffff;
+    padding: 8px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    font-family: Tahoma, Arial;
+    box-shadow: 2px 2px 0px #000;
+    width: 70%;
+    justify-content: center;
+}
+
+.filter-bar.fes-filter input,
+.filter-bar.fes-filter select {
+    border: 2px solid;
+    border-color: #808080 #ffffff #ffffff #808080;
+    background: #ffffff;
+    padding: 3px 6px;
+    font-size: 13px;
+    outline: none;
+}
+
+.filter-bar.fes-filter label {
+    font-family: Tahoma, Arial;
+    font-size: 12px;
+    color: black;
+    margin-right: 4px;
+}
+
+.filter-bar.fes-filter button {
+    border: 2px solid;
+    border-color: #ffffff #404040 #404040 #ffffff;
+    background: #c0c0c0;
+    padding: 4px 10px;
+    font-family: Tahoma, Arial;
+    cursor: pointer;
+}
+
+.filter-bar.fes-filter button:active {
+    border-color: #404040 #ffffff #ffffff #404040;
+}
+
+.categories-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 90%;
+    height: 100%;
+}
+
+.category-btn {
+    padding: 7px 18px;
+    font-size: 13px;
+    background: #dfdbdb;
+    color: black;
+    border: 2px solid #000;
+    border-color: #fff #808080 #aaa8a8 #fff;
+    cursor: pointer;
+    min-width: 90px;
+}
+
+.category-btn:hover {
+    background: #d4dcdd;
+}
+
+.category-btn:active {
+    border-top-color: #808080 #fff #fff #808080;
+    padding-top: 8px;
+    padding-left: 19px;
+}
+
+.category-btn.active {
+    background: rgba(160, 222, 245, 0.4);
+    border-color: #f0ebeb #808080 rgba(160, 222, 245, 0.1) #fff;
+
+}
+
+.categories-box.festivals {
+    border-right: 1px solid rgba(173, 183, 187, 0.9);
+    border-top: 2px solid rgba(173, 183, 187, 0.9);
+    padding-top: 10px;
+}
+
+.festivals-btn {
+    display: flex;
+    gap: 20px;
+    justify-content: end;
+    margin: 10px;
+}
+
+.fa-spin-pulse {
+    font-size: 25px;
+}
+
+.festivals-btn button {
+    width: 50px;
+    height: 50px;
+    margin-left: 2px;
+    border: 2px solid;
+    border-color: #ffffff #404040 #404040 #ffffff;
+    background: #d4d0c8;
+    font-size: 10px;
+    line-height: 10px;
+    cursor: pointer;
+}
+
+.admin .filter-bar {
+    background: linear-gradient(360deg, rgba(254, 134, 134, 0.1)0%, rgba(250, 125, 71, 0.2)100%, #f6e9e4 50%);
+}
+
+.categories-box.admin {
+    position: relative;
+    width: 100%;
+    padding: 30px;
+    border-radius: 34px;
+    background: linear-gradient(145deg, #d9ddca, #080613);
+    box-shadow: 0 15px 40px rgba(120, 85, 55, .08);
+    overflow: hidden;
+}
+
+.categories-box.admin .categories-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.categories-box.admin .category-btn {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .65);
+    backdrop-filter: blur(10px);
+    color: #0e162e;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 14px rgba(120, 90, 60, .05);
+}
+
+.categories-box.admin .category-btn:hover {
+    transform: translateY(-3px);
+    background: #444955;
+    color: #f5e4ca;
+}
+
+.categories-box.admin .category-btn.active {
+    background: linear-gradient(135deg, #d8a676, #b98254);
+    color: white;
+    box-shadow: 0 12px 24px rgba(185, 130, 80, .25);
+}
+
+.categories-box.admin .filter-bar>div {
+    display: flex;
+    flex-direction: column;
+}
+
+.categories-box.admin label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #1f2139;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    font-family: "Inter", sans-serif;
+}
+
+.categories-box.admin label i {
+    color: #e3c8b0;
+}
+
+.categories-box.admin input,
+.categories-box.admin select {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 18px;
+    border: 1px solid rgba(185, 145, 100, .12);
+    background: rgba(255, 255, 255, .75);
+    font-size: 14px;
+    color: #5b4636;
+    transition: .3s ease;
+}
+
+.categories-box.admin input:focus,
+.categories-box.admin select:focus {
+    border-color: #d7a16e;
+    transform: translateY(-2px);
+}
+
+.categories-box.admin select {
+    cursor: pointer;
+}
+
+.categories-box.admin .category-btn:last-child {
+    background: linear-gradient(135deg, #f2dfc7, #262839);
+    color: #403e20;
+}
+
+@media (max-width: 1024px) {
+    .filter-bar {
+        width: 100%;
+        padding-left: 12px;
+    }
+
+    .filter-bar input,
+    .filter-bar select {
+        padding: 6px 20px;
+        margin: 5px;
+    }
+
+    .categories-box {
+        width: 100%;
+    }
+
+    .categories-box.admin {
+        padding: 20px;
+    }
+
+    .categories-box.admin .category-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+        width: 100%;
+    }
+
+    .filter-bar.sort-mode {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .sort-content {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    .filter-bar input,
+    .filter-bar select {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .categories-box.admin .categories-list {
+        justify-content: center;
+    }
+
+    .categories-box.admin .filter-bar>div {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .filter-bar {
+        padding: 8px;
+        gap: 8px;
+    }
+
+    .filter-bar input,
+    .filter-bar select {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .sort-content button {
+        width: 100%;
+        margin: 4px 0;
+    }
+
+    .categories-box {
+        padding: 10px;
+    }
+
+    .category-btn {
+        width: 100%;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .festivals-btn {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .festivals-btn button {
+        width: 44px;
+        height: 44px;
+    }
+}

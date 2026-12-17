@@ -1,0 +1,217 @@
+.fes-box {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 999;
+    backdrop-filter: blur(4px);
+}
+
+.Admin-fes {
+    width: 100%;
+    max-width: 800px;
+    background: linear-gradient(160deg, rgba(17, 23, 39, 0.92), rgba(58, 44, 24, 0.88));
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    color: #f5ead7;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.Admin-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.Admin-head h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.Admin-head button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    transition: 0.3s;
+}
+
+.Admin-head button:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: rotate(360deg) scale(1.05);
+}
+
+.file-fes, .Admin-fes input,
+.Admin-fes select,
+.Admin-fes textarea {
+    width: 100%;
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 248, 238, 0.78);
+    color: #111;
+    outline: none;
+    transition: 0.25s;
+    font-size: 14px;
+}
+
+.Admin-fes input::placeholder,
+.Admin-fes textarea::placeholder {
+    color: #444;
+}
+
+.Admin-fes textarea {
+    min-height: 130px;
+    resize: none;
+}
+
+.checkbox {
+    display: flex;
+    gap: 12px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fbedd3;
+}
+
+.checkbox-item input {
+    width: 18px;
+    height: 18px;
+}
+
+.Afes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.Afes-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.Afes-actions button {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.Afes-actions button:first-child {
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+}
+
+.Afes-actions button:first-child:hover {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.Afes-actions button:last-child {
+    background: #5f647d;
+    color: white;
+}
+
+.Afes-actions button:last-child:hover {
+    background: #737a97;
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 1024px) {
+    .Admin-fes {
+        max-width: 700px;
+        padding: 18px;
+        max-height: 95vh;
+        overflow-y: auto;
+    }
+
+    .Afes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .Admin-fes {
+        max-width: 92%;
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .Admin-head h2 {
+        font-size: 18px;
+    }
+
+    .Afes-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .Afes-actions {
+        flex-direction: column;
+    }
+
+    .Afes-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .fes-box {
+        padding: 10px;
+    }
+
+    .Admin-fes {
+        max-width: 100%;
+        padding: 12px;
+        border-radius: 12px;
+        gap: 10px;
+    }
+
+    .Admin-head h2 {
+        font-size: 16px;
+    }
+
+    .Admin-head button {
+        width: 32px;
+        height: 32px;
+    }
+
+    .file-fes,
+    .Admin-fes input,
+    .Admin-fes select,
+    .Admin-fes textarea {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .Admin-fes textarea {
+        min-height: 100px;
+    }
+
+    .checkbox {
+        flex-direction: column;
+        gap: 6px;
+    }
+}

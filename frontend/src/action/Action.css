@@ -1,0 +1,37 @@
+.rat:active {
+    filter: blur(10px);
+}
+
+.meow-box {
+    display: flex;
+    gap: 6px;
+    padding: 10px;
+}
+
+.meow {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    transform-origin: center;
+    color: rgba(0, 0, 0, 0.1);
+}
+
+.meow:hover {
+    transform: scale(1.2);
+}
+
+.meow.active {
+    fill: gold;
+    transform: scale(1.1);
+}
+
+.meow:active {
+    transform: scale(0.9);
+}
+
+.cat {
+    transform: rotateY(180deg);
+}
+
+.adidat {
+    letter-spacing: 10px;
+}

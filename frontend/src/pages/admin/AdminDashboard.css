@@ -1,0 +1,119 @@
+.Dashboard {
+    height: 100%;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    height: 100%;
+    gap: 20px;
+
+}
+
+.total-fes {
+    grid-row: span 2;
+}
+
+.chart-top {
+    grid-column: span 2;
+}
+
+.total-down {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 20px;
+}
+
+.user-register {
+    display: flex;
+    justify-content: space-between;
+}
+
+.user-register h2 {
+    font-family: "Outfit", sans-serif;
+    font-size: 20px;
+}
+
+.filter-year {
+    margin-top: 20px;
+    background-color: #e0b998;
+}
+
+.fes-country {
+    border-left: solid 0.5px rgba(94, 90, 93, 0.1);
+}
+
+.fes-country h2 {
+    font-family: "Stalinist One", sans-serif;
+    transform: rotate(330deg);
+    margin: 0 0 35px 30px;
+}
+
+@media (max-width: 1024px) {
+    .chart-grid {
+        gap: 16px;
+    }
+
+    .total-down {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .user-register h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .total-fes {
+        grid-row: auto;
+    }
+
+    .chart-top {
+        grid-column: auto;
+    }
+
+    .total-down {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .user-register {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .fes-country h2 {
+        transform: rotate(0deg);
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .chart-grid {
+        gap: 12px;
+    }
+
+    .total-down {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .user-register h2 {
+        font-size: 16px;
+    }
+
+    .filter-year {
+        margin-top: 10px;
+    }
+
+    .fes-country h2 {
+        font-size: 14px;
+    }
+}

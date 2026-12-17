@@ -1,0 +1,190 @@
+.admin-layout {
+    background: radial-gradient(circle at top, #f8fafc 0%, #ece5d9 40%, rgba(44, 41, 8, 0.4) 100%);
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.admin-content {
+    padding: 30px 30px 140px 30px;
+    height: 100%;
+    flex: 1;
+    margin-left: 17%;
+
+}
+
+.admin-table table {
+    background: radial-gradient(circle, rgba(40, 41, 80, 0.2), #c4b9ac, rgba(40, 41, 80, 0.3), rgba(73, 59, 1, 0.3));
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(80, 60, 40, 0.8);
+    width: 100%;
+}
+
+thead {
+    background: rgba(120, 90, 60, .06);
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    color: #2f2f4b;
+}
+
+tbody tr {
+    border-top: 1px solid rgba(120, 90, 60, 0.8);
+}
+
+tbody tr:hover {
+    background: rgba(237, 223, 208, 0.5);
+}
+
+.table-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.table-info img {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.status {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.status.active {
+    background: rgba(80, 156, 200, 0.2);
+}
+
+.status.blocked {
+    background: rgba(70, 54, 25, 0.2);
+}
+
+.table-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.table-actions button {
+    padding: 7px 12px;
+    border-radius: 10px;
+    margin: 5px;
+    cursor: pointer;
+    background: linear-gradient(rgba(191, 119, 74, 0.2), rgba(12, 20, 46, 0.1), rgba(252, 245, 241, 0.2));
+    border: 1px solid rgba(120, 90, 60, 0.1);
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+.table-actions button:hover {
+    transform: translateY(-1px);
+    background: rgba(120, 90, 60, 0.08);
+}
+
+.table-actions button:last-child {
+    color: #7a2e2e;
+}
+
+@media (max-width: 1024px) {
+    .admin-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .table-actions button {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+    .table-info img {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-content {
+        margin-left: 0;
+        padding: 25px;
+    }
+
+    .admin-table {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .admin-table table {
+        width: 100%;
+        min-width: unset;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .table-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .table-info img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .table-actions {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .table-actions button {
+        width: 100%;
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    .status {
+        font-size: 11px;
+        padding: 3px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    th, td {
+        font-size: 12px;
+    }
+
+    .status {
+        font-size: 10px;
+        padding: 3px 8px;
+    }
+
+    .table-actions button {
+        font-size: 12px;
+        padding: 6px;
+    }
+}

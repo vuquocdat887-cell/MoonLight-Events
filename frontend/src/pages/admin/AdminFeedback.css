@@ -1,0 +1,112 @@
+.admin-feedback {
+    padding: 20px;
+}
+
+.feedback-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.feedback-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px;
+    background: #fff;
+}
+
+.fb-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.fb-msg {
+    margin: 10px 0;
+}
+
+.fb-reply {
+    background: #f5f5f5;
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.feedback-card textarea {
+    width: 100%;
+    min-height: 60px;
+    margin-top: 8px;
+}
+
+@media (max-width: 1024px) {
+    .admin-feedback {
+        padding: 16px;
+    }
+
+    .feedback-card {
+        padding: 10px;
+    }
+
+    .fb-top {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-feedback {
+        padding: 14px;
+    }
+
+    .feedback-list {
+        gap: 10px;
+    }
+
+    .fb-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        font-size: 11px;
+    }
+
+    .fb-msg {
+        font-size: 14px;
+    }
+
+    .fb-reply {
+        font-size: 13px;
+    }
+
+    .feedback-card textarea {
+        min-height: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-feedback {
+        padding: 10px;
+    }
+
+    .feedback-card {
+        padding: 8px;
+        border-radius: 8px;
+    }
+
+    .fb-msg {
+        font-size: 13px;
+    }
+
+    .fb-reply {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .fb-top {
+        font-size: 10px;
+    }
+
+    .feedback-card textarea {
+        min-height: 70px;
+        font-size: 13px;
+    }
+}

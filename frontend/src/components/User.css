@@ -1,0 +1,207 @@
+.user-card {
+    display: flex;
+    gap: 16px;
+    padding: 20px;
+    border-radius: 16px;
+    color: white;
+    max-width: 700px;
+    align-items: flex-start;
+}
+
+.user-avatar {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #46d2e5;
+    flex-shrink: 0;
+}
+
+.user-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    height: 200px;
+}
+
+.user-info h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: #ef787a;
+}
+
+.user-info p {
+    margin: 6px 0;
+    color: #ef787a;
+    font-size: 14px;
+}
+
+.user-info .input {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #eee8e8;
+    background: #dbf2f5;
+    color: #000000;
+    outline: none;
+    transition: 0.2s;
+}
+
+.user-info .file-btn {
+    width: 30%;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #eee8e8;
+    background: #dbf2f5;
+    color: #000000;
+    outline: none;
+    transition: 0.2s;
+}
+
+.user-info .input:focus, .user-info .file-btn:hover {
+    border-color: #87deea;
+    box-shadow: 0 0 6px rgba(70, 210, 229, 0.4);
+}
+
+.gender-box {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 14px 0;
+    flex-wrap: wrap;
+}
+
+.gender-box label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: auto;
+    height: auto;
+    padding: 10px 16px;
+    border-radius: 14px;
+    color: #000000;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    transition: 0.25s;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.gender-box label:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.btn-save {
+    margin-top: 12px;
+    padding: 8px 14px;
+    border: none;
+    background: #46d2e5;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-quit {
+    margin-top: 12px;
+    padding: 8px 14px;
+    border: none;
+    background: #46d2e5;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-save:hover, .btn-quit:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 10px rgba(70, 210, 229, 0.5);
+}
+
+
+@media (max-width: 1024px) {
+    .user-card {
+        max-width: 100%;
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .user-avatar {
+        width: 160px;
+        height: 160px;
+    }
+
+    .user-info {
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .user-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .user-avatar {
+        width: 140px;
+        height: 140px;
+    }
+
+    .user-info {
+        width: 100%;
+        align-items: center;
+        height: auto;
+    }
+
+    .user-info .input {
+        width: 100%;
+    }
+
+    .user-info .file-btn {
+        width: 100%;
+    }
+
+    .btn-save,
+    .btn-quit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .user-card {
+        padding: 12px;
+        border-radius: 12px;
+    }
+
+    .user-avatar {
+        width: 110px;
+        height: 110px;
+    }
+
+    .user-info h3 {
+        font-size: 16px;
+    }
+
+    .user-info p {
+        font-size: 13px;
+    }
+
+    .user-info .input,
+    .user-info .file-btn {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    .btn-save,
+    .btn-quit {
+        padding: 10px;
+        font-size: 13px;
+    }
+}

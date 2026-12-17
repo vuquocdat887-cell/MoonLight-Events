@@ -1,0 +1,183 @@
+.feedback-new {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    gap: 14px;
+    padding: 16px;
+    background: linear-gradient(135deg, #fff1c1 0%, #f3d37a 40%, #d6d3d1 100%);
+    border-radius: 14px;
+    max-height: 500px;
+    overflow-y: auto;
+
+}
+
+.feedback-new div {
+    background: rgba(89, 91, 80, 0.2);
+    border-radius: 10px;
+}
+
+.feedback-title {
+    font-size: 20px;
+    font-family: "Black Ops One", system-ui;
+    color: #222;
+    padding-bottom: 10px;
+    border-bottom: solid 1px #5c2e51;
+    margin-bottom: 4px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    text-align: center;
+}
+
+.feedback-item {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #f8f8f8;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.feedback-item:hover {
+    background: linear-gradient(150deg, #fede51 0%, #e1cfbe 70%, #c2ac8d 100%);
+    border-color: #e5e7eb;
+}
+
+.feedback-left {
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    padding: 10px;
+    align-items: flex-start;
+}
+
+.feedback-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.feedback-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 100%;
+    overflow: hidden;
+    align-items: flex-start;
+}
+
+.feedback-user {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+    color: #111827;
+}
+
+.feedback-content {
+    font-size: 16px;
+    color: #2b3851;
+    max-width: 100%;
+    white-space: normal;
+    word-break: break-word;
+}
+
+.feedback-time {
+    font-size: 12px;
+    color: #5c451b;
+    white-space: nowrap;
+    margin-left: 12px;
+}
+
+
+@media (max-width: 1024px) {
+    .feedback-new {
+        padding: 14px;
+        max-height: 450px;
+    }
+
+    .feedback-item {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .feedback-left {
+        gap: 20px;
+    }
+
+    .feedback-content {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .feedback-new {
+        max-height: 400px;
+        padding: 12px;
+    }
+
+    .feedback-item {
+        flex-direction: column;
+        align-items: flex-start;
+        overflow: hidden;
+    }
+
+    .feedback-left {
+        gap: 12px;
+        padding: 6px;
+        width: 100%;
+    }
+
+    .feedback-avatar {
+        width: 44px;
+        height: 44px;
+    }
+
+    .feedback-time {
+        margin-left: 0;
+        margin-top: 4px;
+    }
+
+    .feedback-content {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .feedback-new {
+        padding: 10px;
+        gap: 10px;
+        max-height: 350px;
+    }
+
+    .feedback-title {
+        font-size: 16px;
+    }
+
+    .feedback-item {
+        padding: 8px;
+        border-radius: 10px;
+    }
+
+    .feedback-avatar {
+        width: 38px;
+        height: 38px;
+    }
+
+    .feedback-user {
+        font-size: 13px;
+    }
+
+    .feedback-content {
+        font-size: 13px;
+    }
+
+    .feedback-time {
+        font-size: 11px;
+    }
+}
